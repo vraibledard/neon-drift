@@ -1,0 +1,2 @@
+version=2.1.0
+url=https://github.com/vraiblederad/neon-drift/releases/latest/download/NeonDrift.exe
